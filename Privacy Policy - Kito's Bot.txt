@@ -1,0 +1,68 @@
+Privacy Policy – Kito's Bot
+
+Date d’entrée en vigueur : 21 janvier 2026
+
+Chez Kito's Bot, la confidentialité de nos utilisateurs est une priorité. Cette politique explique quelles informations nous collectons, comment nous les utilisons et vos droits concernant vos données.
+
+1. Informations collectées
+
+Lorsque vous utilisez Kito's Bot, nous pouvons collecter les informations suivantes :
+
+Identifiant Discord : pour permettre le fonctionnement du bot et personnaliser l’expérience.
+
+Messages envoyés au bot : pour générer des réponses et améliorer les performances de l’IA.
+
+Données techniques : comme les informations sur le serveur Discord et les interactions avec le bot (ex. commandes utilisées).
+
+Nous ne collectons jamais d’informations sensibles comme les mots de passe, informations bancaires ou données personnelles confidentielles.
+
+2. Utilisation des informations
+
+Les informations collectées sont utilisées pour :
+
+Fournir et améliorer les fonctionnalités de Kito's Bot
+
+Analyser l’utilisation du bot pour le rendre plus efficace et sûr
+
+Détecter et prévenir les abus ou comportements nuisibles
+
+Nous ne vendons ni ne partageons vos informations avec des tiers à des fins commerciales.
+
+3. Stockage et sécurité
+
+Vos données sont stockées de manière sécurisée et sont accessibles uniquement aux administrateurs de Kito's Bot. Nous prenons des mesures techniques et organisationnelles pour protéger vos informations contre tout accès non autorisé, modification ou suppression.
+
+4. Partage limité d’informations
+
+Dans certaines situations limitées, nous pouvons partager des informations si la loi l’exige ou pour protéger nos droits et la sécurité des utilisateurs :
+
+Pour se conformer à une obligation légale
+
+Pour protéger et défendre nos droits ou la sécurité des utilisateurs
+
+Dans le cadre d’une fusion, acquisition ou vente de nos actifs
+
+5. Conservation des données
+
+Nous conservons vos données uniquement le temps nécessaire pour fournir le service et améliorer le bot. Les messages et interactions sont supprimés périodiquement selon nos procédures internes.
+
+6. Vos droits
+
+Vous avez le droit de :
+
+Demander l’accès aux données que nous détenons sur vous
+
+Demander la correction ou la suppression de vos données
+
+Retirer votre consentement à tout moment
+
+Pour exercer vos droits, contactez-nous à contact@kitosbot.com
+.
+
+7. Modifications de la Privacy Policy
+
+Nous pouvons mettre à jour cette politique de confidentialité de temps en temps. Les modifications seront publiées ici avec la date d’entrée en vigueur mise à jour. L’utilisation continue de Kito's Bot constitue votre acceptation de la politique mise à jour.
+
+8. Contact
+
+Pour toute question concernant cette Privacy Policy, contactez-nous à : contact@kitosbot.com
